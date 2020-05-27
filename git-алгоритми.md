@@ -15,7 +15,6 @@
 2. Подтягиваем девелоп `git pull origin develop`.
 3. Решаем конфликт.
 4. Делаем форс пуш в свою ветку.
-5. Идем в [ветки](https://github.com/QuarantineGameTeam/team_5_game/branches) и создаем `Pull Request`, где веткой назначения выбираем `develop`.
 
 
 ### Справка по теме
