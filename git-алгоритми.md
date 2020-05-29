@@ -19,6 +19,7 @@
 
 ### Справка по теме
 
+- [Git Book](https://git-scm.com/book/en/v2/)
 - [Безболезненное разрешение Merge конфликтов в Git](https://m.habr.com/ru/post/323234/)
 - [Решение merge-конфликтов (видео)](https://www.youtube.com/watch?v=sMLazIg9xIY)
 
