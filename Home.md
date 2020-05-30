@@ -47,4 +47,4 @@ c   .  B  .
 
 
 ## Етапи
-- [тиждень 1](https://github.com/QuarantineGameTeam/team_5_game/wiki/%D0%A2%D0%B8%D0%B6%D0%B4%D0%B5%D0%BD%D1%8C-1)
+- [тиждень 1 *(26.05-01.06)*](https://github.com/QuarantineGameTeam/team_5_game/wiki/%D0%A2%D0%B8%D0%B6%D0%B4%D0%B5%D0%BD%D1%8C-1)
