@@ -23,5 +23,3 @@
 - [Безболезненное разрешение Merge конфликтов в Git](https://m.habr.com/ru/post/323234/)
 - [Решение merge-конфликтов (видео)](https://www.youtube.com/watch?v=sMLazIg9xIY)
 - [Git Squash: як поєднувати деілька комітів в один](https://www.freecodecamp.org/forum/t/how-to-squash-multiple-commits-into-one-with-git-squash/13231)
-
-
