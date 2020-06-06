@@ -1,6 +1,6 @@
 ## Что видит пользователь
 
-> Обсуждение происходит в гугл-файле [[тут](https://docs.google.com/document/d/1RGM1XRyteBfQuEfph94Se4PkdzROGA_Pr4vpseoK-Ks/edit#)], на эту страницу попадают согласованные результаты.
+> На эту страницу попадают результаты [[этого обсуждения](https://docs.google.com/document/d/1RGM1XRyteBfQuEfph94Se4PkdzROGA_Pr4vpseoK-Ks/edit#)].
 
 * Найти телеграмм бота игры
 * Нажать кнопку “Старт”
