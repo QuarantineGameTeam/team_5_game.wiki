@@ -9,7 +9,7 @@
 
 - [Sasha Bondar: Telegram bot Golang demo (video)](https://www.youtube.com/watch?v=U0QfP_2_5RY)
 - [Приклад реєстрації і створення Телеграм-бота (Marco Polo example)](https://www.sohamkamani.com/golang/telegram-bot/)
-- [Приклад задачі на інтерфейси гри](https://github.com/QuarantineGameTeam/team_5_game/wiki/Game-Interfaces-Problem-Example)
+- [Приклад задачі на інтерфейси гри](https://github.com/QuarantineGameTeam/team_5_game/wiki/First-issues)
 - [Cписок актуальних і найбільш рейтингових бібліотек і фреймворків Go](https://github.com/avelino/awesome-go)
 
 
