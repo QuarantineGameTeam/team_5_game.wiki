@@ -1,6 +1,6 @@
 ## Что видит пользователь
 
-> На эту страницу попадают результаты [[этого обсуждения](https://docs.google.com/document/d/1RGM1XRyteBfQuEfph94Se4PkdzROGA_Pr4vpseoK-Ks/edit#)].
+> На эту страницу попадают результаты [[обсуждения в гугл-доке](https://docs.google.com/document/d/1RGM1XRyteBfQuEfph94Se4PkdzROGA_Pr4vpseoK-Ks/edit#)].
 
 * Найти телеграмм бота игры
 * Нажать кнопку “Старт”
